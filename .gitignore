@@ -1,0 +1,31 @@
+# ---------- 项目数据 / 临时文件 ----------
+.workbuddy/
+
+# ---------- 大体积第三方资源（不进仓库）----------
+# Armbian 系统镜像 353MB + 烧录工具
+firmware/
+# 传感器套件厂商资料包 38MB
+37款传感器套件资料/
+# 第三方资料压缩包
+*.rar
+【wavgat旗舰店】*.zip
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- 构建 / 备份产物 ----------
+*.bak
+*.bak-*
+*.partial
+build/
+uno-build/
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

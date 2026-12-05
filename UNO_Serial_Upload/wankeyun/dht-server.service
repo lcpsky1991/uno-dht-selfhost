@@ -1,0 +1,17 @@
+[Unit]
+Description=DHT11 temperature/humidity HTTP receiver (onecloud)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/dht11
+Environment=DHT_DB=/opt/dht11/data/dht11.db
+Environment=DHT_PORT=8080
+ExecStart=/usr/bin/python3 -u /opt/dht11/dht_server.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

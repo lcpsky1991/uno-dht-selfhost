@@ -1,0 +1,16 @@
+[Unit]
+Description=DHT11 UNO USB serial to HTTP bridge (onecloud)
+After=dht-server.service
+Requires=dht-server.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/dht11
+# 50 秒节流：兼容 2 秒一条的自检固件，也不会误杀 60 秒一条的正式固件
+ExecStart=/usr/bin/python3 -u /opt/dht11/dht_bridge.py --min-interval 50
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
