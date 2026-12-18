@@ -1,0 +1,24 @@
+{
+  "listen": "127.0.0.1",
+  "port": 8090,
+  "dht_api": "http://127.0.0.1:8080",
+  "relay_ip": "",
+  "relay_timeout": 1.5,
+  "thresholds": {
+    "temp_high": 32,
+    "temp_low": 10,
+    "hum_low": 10,
+    "hum_high": 85
+  },
+  "services": [
+    "nginx",
+    "php8.2-fpm",
+    "lcp-client",
+    "vaultwarden",
+    "syncthing",
+    "tailscaled",
+    "dht-server",
+    "dht-bridge",
+    "home-panel"
+  ]
+}

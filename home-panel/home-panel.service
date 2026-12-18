@@ -1,0 +1,13 @@
+[Unit]
+Description=Home Panel - DHT dashboard + relay control + service status
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/home-panel/panel.py
+Restart=on-failure
+RestartSec=5
+MemoryMax=64M
+
+[Install]
+WantedBy=multi-user.target
